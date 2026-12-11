@@ -9,7 +9,7 @@ client's **electronic signature**.
 ClauseDrop contains **no AI of its own**. You connect **your own Claude** to it, and Claude does the writing.
 ClauseDrop handles the database, the editor, the client page and the signature.
 
-**🌐 Live app: https://clausedrop.vercel.app**
+**🌐 Live app: https://clausedrop.vercel.app** · **📦 Code: https://github.com/ayush-244/clausedrop**
 
 ![Dashboard](docs/images/dashboard.png)
 
@@ -286,7 +286,7 @@ The server always recalculates totals. Totals shown in the browser while you typ
 
 ```bash
 # 1. Get the code
-git clone <this-repo-url> clausedrop
+git clone https://github.com/ayush-244/clausedrop.git
 cd clausedrop
 
 # 2. Install packages
