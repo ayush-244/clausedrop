@@ -5,3 +5,8 @@
 node_modules
 .vercel
 *.log
+
+# Large media (e.g. demo recordings) never ship to Vercel
+*.mp4
+*.mov
+*.mkv
